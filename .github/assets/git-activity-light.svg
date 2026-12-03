@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="760" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity: commits, opened PRs, merged PRs and reviews</title>
-<desc id="desc">commits: 31 in 30 days, 0 in 7 days, 82 in 365 days; prs opened: 76 in 30 days, 0 in 7 days, 107 in 365 days; prs merged: 58 in 30 days, 0 in 7 days, 82 in 365 days; reviews: 0 in 30 days, 0 in 7 days, 0 in 365 days. Merged PRs are public PRs authored by the profile owner; opened and merged counts overlap. Monthly bars cover 2025-12-03 to 2026-12-02: 5,924 GitHub contributions, not just commits. The edge months may be partial. GitHub counting and visibility rules apply.</desc>
+<desc id="desc">commits: 31 in 30 days, 0 in 7 days, 82 in 365 days; prs opened: 76 in 30 days, 0 in 7 days, 107 in 365 days; prs merged: 58 in 30 days, 0 in 7 days, 82 in 365 days; reviews: 0 in 30 days, 0 in 7 days, 0 in 365 days. Merged PRs are public PRs authored by the profile owner; opened and merged counts overlap. Monthly bars cover 2025-12-04 to 2026-12-03: 5,940 GitHub contributions, not just commits. The edge months may be partial. GitHub counting and visibility rules apply.</desc>
 <g font-family="Verdana, Arial, sans-serif">
 <svg x="3%" width="94%" height="100%">
 <text x="0" y="51.38" fill="#1f2328" font-size="23.55" font-weight="700" letter-spacing="3.21">SIDE QUEST TELEMETRY</text>
@@ -91,8 +91,8 @@
 <rect class="month-bar" x="85.846154%" y="439.94" width="5.230769%" height="224.79" fill="#bc4c00"><title>November 2026: 1,714 contributions in this window</title></rect>
 <text x="88.461538%" y="429.24" text-anchor="middle" fill="#bc4c00" font-size="18.20" font-weight="700">1,714</text>
 <text x="88.461538%" y="692.56" text-anchor="middle" fill="#1f2328" font-size="18.20">Nov</text>
-<rect class="month-bar" x="93.538462%" y="663.03" width="5.230769%" height="1.70" fill="#9a4000"><title>December 2026: 13 contributions in this window</title></rect>
-<text x="96.153846%" y="652.32" text-anchor="middle" fill="#9a4000" font-size="18.20" font-weight="700">13</text>
+<rect class="month-bar" x="93.538462%" y="660.93" width="5.230769%" height="3.80" fill="#9a4000"><title>December 2026: 29 contributions in this window</title></rect>
+<text x="96.153846%" y="650.22" text-anchor="middle" fill="#9a4000" font-size="18.20" font-weight="700">29</text>
 <text x="96.153846%" y="692.56" text-anchor="middle" fill="#1f2328" font-size="18.20">Dec</text>
-<text x="100%" y="747.15" text-anchor="end" fill="#59636e" font-size="16.06">2026-12-02 · UTC</text>
+<text x="100%" y="747.15" text-anchor="end" fill="#59636e" font-size="16.06">2026-12-03 · UTC</text>
 </svg></g></svg>
