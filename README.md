@@ -189,7 +189,7 @@ has merged, or a release has been published.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-3-light.svg">
-  <img src=".github/assets/project-3-light.svg" width="390" alt="oxsecurity/megalinter: 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or locally.">
+  <img src=".github/assets/project-3-light.svg" width="390" alt="oxsecurity/megalinter: 🦙 Lint your whole repository in one command: 66 languages, 22 formats, security, spelling and copy-pastes. In CI, on your machine, or as the guardrail of your coding agent.">
 </picture>
 </a>
 <a href="https://github.com/Patrick-Kappen/terraform-provider-azuredevops">
